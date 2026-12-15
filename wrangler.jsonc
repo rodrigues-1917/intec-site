@@ -1,0 +1,10 @@
+// Configuração do Worker do site no Cloudflare (ver _conhecimento/publicar.md).
+// "name" tem que ser igual ao nome do Worker no painel.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "nameless-river-9925",
+  "compatibility_date": "2026-12-15",
+  "assets": {
+    "directory": "./dist"
+  }
+}
