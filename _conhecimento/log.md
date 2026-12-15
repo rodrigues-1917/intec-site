@@ -1,6 +1,7 @@
 # Site — log
 
 ## 15/12/2026
+- [claude] **GitHub + publicação automática**: código enviado ao GitHub privado `rodrigues-1917/intec-site`; Kalebe ligou ao Worker `nameless-river-9925` (Workers Builds). Primeiro build publicou a versão sem `noindex`; conferido no ar.
 - [claude] **Publicação (S-03)**: Kalebe explicou como publica (Worker `nameless-river-9925`, upload manual do `dist/`). `publicar.md` atualizado; aberta `S-06` para publicar a versão sem `noindex`.
 - [claude] **Liberar no Google (S-01, S-04)**: confirmado que `Site/` gera exatamente o que está no ar. Tirado `noindex, nofollow` do `index.html` (OK do Kalebe), adicionados canonical, `public/robots.txt` e `public/sitemap.xml`, `dist/` refeito (mesmos arquivos JS/CSS). Git local criado. Cópia antes da mudança em `90_Historico/Site/_bak/antes_liberar_google/`. Ainda não publicado.
 - [claude] **Estrutura multiagente**: criados `LEIA-ME.md` e `_conhecimento/` (marca, mapa do código, pendências S-01 a S-05). Nada do código foi alterado.
