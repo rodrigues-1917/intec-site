@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://intecindustrial.com.br/sitemap.xml
