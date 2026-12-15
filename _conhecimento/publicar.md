@@ -15,11 +15,15 @@ Atualizado: 15/12/2026 [claude]
 - Domínio `intecindustrial.com.br` registrado no Registro.br, nameservers `jim.ns.cloudflare.com` e `rosalie.ns.cloudflare.com`. Ligado ao Worker como *Custom Domain* (registro DNS tipo "Worker", proxy ativo). Registros MX/TXT de e-mail mantidos.
 - Vercel (`vercel --prod`, pasta `.vercel/`, projeto `intec-site`) foi a hospedagem anterior; saiu porque o plano gratuito não permite uso comercial. Não é o site oficial.
 
-## Como atualizar o site (método do Kalebe)
-1. Em `Site/`: `npm i` (só se precisar) e `npm run build` → gera `dist/`.
-2. Conferir: `dist/index.html` sem `noindex`; `dist/robots.txt` e `dist/sitemap.xml` existem.
-3. Cloudflare → Workers & Pages → `nameless-river-9925` → **New deployment** → arrastar o **conteúdo** da pasta `dist/` (não a pasta em si).
-4. Não precisa mexer em domínio/DNS.
+## Como atualizar o site (método novo, decidido em 15/12/2026)
+- Código no GitHub, repositório **privado** `rodrigues-1917/intec-site` (branch `main`). O Claude envia com o app do Claude instalado nesse repositório.
+- O Worker `nameless-river-9925` fica ligado ao repositório pelo **Workers Builds**: cada envio (push) para `main` gera o build e publica sozinho.
+- Configuração do Worker no código: `wrangler.jsonc` (nome do Worker + pasta `dist/`). O `name` lá tem que ser igual ao nome no painel.
+- Configuração no painel (Worker → Settings → Build): comando de build `npm run build`; comando de deploy `npx wrangler deploy`; pasta raiz `/`; branch `main`.
+- Depois de mudar o site: commit em `Site/` e push para o GitHub. Não precisa mais arrastar `dist/`.
+
+## Método antigo (só se o GitHub falhar)
+Rodar `npm run build` em `Site/`; Cloudflare → Workers & Pages → `nameless-river-9925` → **New deployment** → arrastar o **conteúdo** de `dist/`.
 
 ## Depois de publicar
 - Abrir https://intecindustrial.com.br/ e ver o código-fonte (Ctrl+U): não pode ter `noindex`.
