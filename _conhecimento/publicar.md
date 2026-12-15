@@ -21,6 +21,7 @@ Atualizado: 15/12/2026 [claude]
 - Configuração do Worker no código: `wrangler.jsonc` (nome do Worker + pasta `dist/`). O `name` lá tem que ser igual ao nome no painel.
 - Configuração no painel (Worker → Settings → Build): comando de build `npm run build`; comando de deploy `npx wrangler deploy`; pasta raiz `/`; branch `main`.
 - Depois de mudar o site: commit em `Site/` e push para o GitHub. Não precisa mais arrastar `dist/`.
+- Repositório ligado ao Worker pelo Kalebe em 15/12/2026. Ligar não dispara build sozinho: o primeiro build vem com o próximo push.
 
 ## Método antigo (só se o GitHub falhar)
 Rodar `npm run build` em `Site/`; Cloudflare → Workers & Pages → `nameless-river-9925` → **New deployment** → arrastar o **conteúdo** de `dist/`.
