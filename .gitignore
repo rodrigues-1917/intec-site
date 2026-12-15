@@ -1,0 +1,13 @@
+# dependências e build (gerados, não versionar)
+node_modules/
+dist/
+
+# ligação antiga com a Vercel (não é a hospedagem atual)
+.vercel
+
+# sistema / editor
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*
